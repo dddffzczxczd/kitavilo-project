@@ -60,6 +60,10 @@ npm run dev
 | `npm run build` | 检查类型并构建到 `out/`，不生成安装程序 |
 | `npm start` | 启动上一次构建的应用 |
 
+## 界面开发规范
+
+安装依赖后，阅读 `node_modules/kitavilo-ui/README.md` 的「应用界面开发规范」。规范与组件版本一起锁定，更新组件时同步更新。也可以[在线查看最新版](https://github.com/dddffzczxczd/kitavilo-ui#应用界面开发规范)。
+
 ## 更新组件库
 
 模板通过带版本号的 [GitHub Release](https://github.com/dddffzczxczd/kitavilo-ui/releases) 安装组件库。应用启动时不会自动更新。要升级到最新正式版，运行以下命令。

@@ -13,7 +13,7 @@
     "update:ui": "node update-ui.mjs"
   },
   "dependencies": {
-    "kitavilo-ui": "https://github.com/dddffzczxczd/kitavilo-ui/releases/download/v0.1.0/kitavilo-ui.tgz",
+    "kitavilo-ui": "https://github.com/dddffzczxczd/kitavilo-ui/releases/download/v0.1.1/kitavilo-ui.tgz",
     "lucide-react": "1.66.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
