@@ -64,6 +64,10 @@ npm run dev
 
 安装依赖后，阅读 `node_modules/kitavilo-ui/README.md` 的「应用界面开发规范」。规范与组件版本一起锁定，更新组件时同步更新。也可以[在线查看最新版](https://github.com/dddffzczxczd/kitavilo-ui#应用界面开发规范)。
 
+根目录的 `AGENTS.md` 提醒 Codex 在开发界面前读取已安装的规范和 `node_modules/kitavilo-ui/dist/types/index.d.ts`，优先复用现有组件。更新成功后，脚本只在缺少入口时追加一次「Kitavilo UI 组件复用」段落。不会改写原有内容，也不会替换已存在的入口。首次添加后请重新开启 Codex 会话。
+
+旧项目的更新脚本不会随 npm 依赖升级。只需把[模板 AGENTS.md](./AGENTS.md) 的内容追加到原文件一次，或将[更新脚本](./update-ui.mjs) 的变更合并到本项目。已有自定义规则时保留原文。之后照常运行更新命令。
+
 ## 更新组件库
 
 模板通过带版本号的 [GitHub Release](https://github.com/dddffzczxczd/kitavilo-ui/releases) 安装组件库。应用启动时不会自动更新。要升级到最新正式版，运行以下命令。
@@ -80,7 +84,7 @@ npm run update:ui -- 0.1.0
 npm test
 ```
 
-检查通过后一起提交 `package.json` 和 `package-lock.json`。更新命令只安装组件库，模板页面和窗口代码由你的项目维护。
+检查通过后一起提交 `package.json`、`package-lock.json` 和首次新增或追加的 `AGENTS.md`。更新命令不会修改模板页面和窗口代码。
 
 ## 常见问题
 
